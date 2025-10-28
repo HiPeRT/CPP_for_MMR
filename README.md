@@ -1,5 +1,8 @@
-# CPP_For_MMR
+# C, C++ and Cmake in 1 hour (ok, maybe 2...)
 
-Corso di C++ e Git per gli studenti MAT di MMR Driverless
+Courses of C/C++
 
-Enjoy!
+Basics of cmake with examples
+
+# Contacts
+paolo.burgio@unimore.it
